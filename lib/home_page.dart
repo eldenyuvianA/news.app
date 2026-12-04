@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'latihan71_http/post_list_screen.dart';
 import 'latihan72_dio/post_list_dio_screen.dart';
 import 'latihan73_upload/profile_screen.dart';
+import 'latihan83_offline/offline_post_list_screen.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -27,6 +28,14 @@ class HomePage extends StatelessWidget {
         'Upload foto profil (multipart)',
         const ProfileScreen(),
       ),
+
+      (
+      Icons.offline_bolt,
+      'Latihan 8.3',
+      'Offline cache dengan Hive',
+      const OfflinePostListScreen(),
+      ),
+
     ];
 
     return Scaffold(
